@@ -1,9 +1,10 @@
-import pytest
 from src.product import Product
 
 
 def test_product_initialization():
-    """Тест корректности инициализации товара."""
+    """
+    Тест корректности инициализации товара
+    """
     product = Product("Ноутбук", "Мощный игровой", 150000.0, 10)
 
     assert product.name == "Ноутбук"
